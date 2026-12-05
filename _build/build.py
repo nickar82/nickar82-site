@@ -7,6 +7,7 @@ YT = "https://www.youtube.com/@nickar82"
 LINKTREE = "https://linktr.ee/DJNickar"
 TRAILER = "XggUQojWwqk"
 GAMEPLAY = "9RpvdBLgC6g"
+GAMEPLAY43 = "VmTGwqmzw2s"
 SWRC_COVER = "https://img.itch.zone/aW1nLzMyNjc2OTA4LnBuZw==/original/Gq25pS.png"
 SWRC_SHOTS = ['https://img.itch.zone/aW1hZ2UvNTQyMzg4OC8zMjY3NjkyNy5qcGc=/original/eTc%2ByM.jpg', 'https://img.itch.zone/aW1hZ2UvNTQyMzg4OC8zMjY3NjkyNi5qcGc=/original/4gkXI4.jpg', 'https://img.itch.zone/aW1hZ2UvNTQyMzg4OC8zMjY3NjkyNS5qcGc=/original/a8btcV.jpg', 'https://img.itch.zone/aW1hZ2UvNTQyMzg4OC8zMjY3NjkyOC5qcGc=/original/EJbsL1.jpg', 'https://img.itch.zone/aW1hZ2UvNTQyMzg4OC8zMjY3NjkyNC5qcGc=/original/W1pj1L.jpg']
 COFFEE = "https://buymeacoffee.com/nickar82p"
@@ -262,6 +263,7 @@ page("games/swrc89/index.html", "Super World Road Challenge '89",
 <h2 class="display" style="font-size:28px;margin:40px 0 12px">Pure 16-bit style</h2>
 <p style="font-size:18px">Detailed pixel art, a CRT filter with scanlines, original synthwave and arcade music on the in-car radio, and a talkative co-driver with her own voice.</p>
 <h2 class="display" style="font-size:28px;margin:40px 0 16px">Gameplay</h2>
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/{GAMEPLAY43}" title="Super World Road Challenge '89 — 30 seconds of gameplay" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen style="aspect-ratio:4/3;margin-bottom:16px"></iframe>
 <iframe class="video" src="https://www.youtube-nocookie.com/embed/{GAMEPLAY}" title="Super World Road Challenge '89 — gameplay" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
 </div>
 <aside aria-label="Get the game">
@@ -400,7 +402,7 @@ page("press/index.html", "Press kit", "Press kit for Nickar and Super World Road
 <p><a href="/assets/img/logo.webp" download>Nickar logo (1600×900)</a> · <a href="/assets/img/icon-512.png" download>Pixel “N” icon (512×512)</a></p>
 <h2>Super World Road Challenge '89</h2>
 <ul><li>Genre: 16-bit arcade racing on real roads</li><li>Platforms: Windows, Linux (Steam and Android coming)</li><li>Released: November 2026 on itch.io</li><li>Price: €4.99</li><li>Players: 1–2 local split screen</li><li>Stages: 32, rebuilt from real map data</li></ul>
-<p>Trailer: <a href="https://www.youtube.com/watch?v={TRAILER}">YouTube</a> · Gameplay: <a href="https://www.youtube.com/watch?v={GAMEPLAY}">YouTube</a> · Screenshots and store page: <a href="{ITCH_SWRC}">itch.io</a></p>
+<p>Trailer: <a href="https://www.youtube.com/watch?v={TRAILER}">YouTube</a> · Gameplay: <a href="https://www.youtube.com/watch?v={GAMEPLAY43}">30 seconds</a> and <a href="https://www.youtube.com/watch?v={GAMEPLAY}">70 seconds</a> on YouTube · Screenshots and store page: <a href="{ITCH_SWRC}">itch.io</a></p>
 </article>
 """, active="Press kit")
 
