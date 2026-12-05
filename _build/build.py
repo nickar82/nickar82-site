@@ -105,6 +105,9 @@ GAMES = [
          meta="Android · Coming to Google Play", img=None),
 ]
 APPS = [
+    dict(icon="T", name="Tapeify", platform="Android app",
+         text="An animated cassette that shows what Spotify or any music app is playing — handwritten labels, retro cassettes and your own pictures.",
+         price="Free · Pro", cta=None, page="/apps/tapeify/"),
     dict(icon="A", name="AimMap", platform="Android app",
          text="Point your phone at a building or landmark: the live camera and a rotating map with a view cone show you what it is.",
          price="Free · Pro €1.49", cta=None),
@@ -129,7 +132,7 @@ def game_card(g):
 
 
 def app_card(a):
-    btn = f'<a class="btn btn-line" href="{a["cta"]}">Get it</a>' if a["cta"] else '<span class="btn btn-soon">Soon</span>'
+    btn = f'<a class="btn btn-line" href="{a["cta"]}">Get it</a>' if a["cta"] else (f'<a class="btn btn-line" href="{a["page"]}">Details</a>' if a.get("page") else '<span class="btn btn-soon">Soon</span>')
     return f"""<article class="card"><div class="body">
 <div class="app-head"><div class="app-icon" aria-hidden="true">{a['icon']}</div><div><h3>{a['name']}</h3><span style="color:var(--cyan);font-size:14px">{a['platform']}</span></div></div>
 <p>{a['text']}</p>
@@ -290,6 +293,56 @@ page("apps/index.html", "Apps & Utilities", "Android apps, Windows utilities and
 <section class="page-hero"><div class="wrap"><h1>Apps &amp; Utilities</h1><p>Small, focused tools for Android, Windows and Chrome — built because I needed them myself.</p></div></section>
 <section class="wrap section"><div class="cards">{''.join(app_card(a) for a in APPS)}</div></section>
 {YT_CTA}
+""", active="Apps")
+
+
+# ---------- TAPEIFY ----------
+page("apps/tapeify/index.html", "Tapeify", "Tapeify turns your phone into an animated cassette that shows what Spotify or any music app is playing.", f"""
+<section class="page-hero"><div class="wrap"><h1>Tapeify</h1><p>Your music, on a mixtape. Coming soon to Google Play.</p></div></section>
+<article class="wrap section prose">
+<p>Tapeify turns your phone into a spinning cassette that shows what's playing right now in Spotify, YouTube Music or any other music app. The song and the playlist are written by hand on stickers, the reels turn while the music plays, and you choose the cassette, the picture and the sticker style — even a photo of your own.</p>
+<ul>
+<li>Always landscape, and the screen stays on: perfect on a desk, a dock or the car</li>
+<li>Swipe from the left for the options, down from the top for the music controls</li>
+<li>Save your favourite looks and swipe between them</li>
+<li>Free with ads · Tapeify Pro unlocks everything and removes the ads</li>
+</ul>
+<p><a href="/apps/tapeify/privacy/">Tapeify privacy policy</a></p>
+</article>
+""", active="Apps")
+
+page("apps/tapeify/privacy/index.html", "Tapeify privacy policy", "Privacy policy for the Tapeify Android app.", f"""
+<section class="page-hero"><div class="wrap"><h1>Tapeify privacy policy</h1><p>Effective 5 December 2026</p></div></section>
+<article class="wrap section prose">
+<p>Tapeify is an Android app made by Nikolaos Karazafeiris (Nickar Electronic Games '82), Greece. Contact: <a href="mailto:nickar82@gmail.com">nickar82@gmail.com</a>. This policy explains what the app does with information on your phone.</p>
+
+<h2>What's playing (notification access)</h2>
+<p>To show the song on the cassette, Tapeify asks for Android's notification access. This is the only way Android lets an app see what a music app is playing. Tapeify uses it only to read the song title, artist, album, cover picture, play/pause state and the name of the music app that is playing, and to send play, pause, next and previous commands when you tap the music controls. It ignores all other notifications. This information is used on your phone only: it is not stored, not sent to us and not shared with anyone. You can turn the access off at any time in Android's settings.</p>
+
+<h2>Your photos</h2>
+<p>If you pick a photo for the cassette, Tapeify keeps a copy inside the app's private storage on your phone. Photos are never uploaded. Removing a photo in the app or uninstalling the app deletes the copies.</p>
+
+<h2>Settings</h2>
+<p>Your cassettes, pictures, stickers, label texts and saved variations are stored on your phone only.</p>
+
+<h2>Purchases</h2>
+<p>Tapeify Pro is sold through Google Play. Google handles the payment; we never see your payment details. The app only checks with Google Play whether Pro has been bought on your account. See the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a>.</p>
+
+<h2>Ads (free version)</h2>
+<p>The free version shows ads from Google AdMob in the options panel and, if you choose to watch one, a rewarded ad that unlocks Pro for 24 hours. To show and measure ads, Google may collect and use information such as your device's advertising ID, IP address, approximate location, device type and how you interact with ads. In the European Economic Area, the UK and Switzerland, Tapeify asks for your consent through Google's consent form before personalized ads are shown, and you can change your choice at any time with "Ad privacy choices" in the options. You can also reset or delete your advertising ID in Android's settings. Learn more in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use its services</a>. Tapeify Pro shows no ads.</p>
+
+<h2>What we don't do</h2>
+<p>Tapeify has no accounts, no analytics of its own and no servers of its own. We do not sell personal data.</p>
+
+<h2>Children</h2>
+<p>Tapeify is not directed at children under 13.</p>
+
+<h2>Deleting your data</h2>
+<p>Everything Tapeify keeps is on your phone; uninstalling the app deletes it. For data collected by Google for ads, use your Google account and Android ad settings. Questions or requests: <a href="mailto:nickar82@gmail.com">nickar82@gmail.com</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+</article>
 """, active="Apps")
 
 # ---------- BLOG ----------
